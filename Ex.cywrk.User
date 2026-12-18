@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CyXmlSerializer>
+<!--This file is machine generated and read. It is not intended to be edited by hand.-->
+<!--Due to this, there is no schema for this file.-->
+<CyGuid_843a90a4-0c4b-4e44-991d-05e7fb117a21 type_name="CyDesigner.Common.ProjMgmt.Model.CyPrjMgmtWrkspcCustomData" version="4">
+<CyGuid_fdba8dfd-b15b-4469-9bbb-9e40c3e70997 type_name="CyDesigner.Common.Base.CyCustomData" version="2">
+<userData>
+<dataGuid v="1b906a0f-a7b6-4e4d-a428-82f98b53cb35">
+<CyGuid_1b906a0f-a7b6-4e4d-a428-82f98b53cb35 type_name="CyDesigner.Common.ProjMgmt.GUI.CyExplorerWindow+CyExplorerWindowState" version="3" SelectedTab="Source">
+<TreeKeys>
+<v>Source</v>
+<v>Components</v>
+<v>Output</v>
+</TreeKeys>
+<TreeStates>
+<CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237 type_name="CyDesigner.Common.Base.Controls.CyTreeViewState" version="1" SelectedNodeId="Ex\exproj\exproj.cydwr\Pins">
+<ExpandedNodeIds>
+<v>Ex</v>
+<v>Ex\exproj</v>
+<v>Ex\exproj\TopDesign</v>
+<v>Ex\exproj\exproj.cydwr</v>
+<v>Ex\exproj\exproj.cydwr\Pins</v>
+<v>Ex\exproj\exproj.cydwr\Analog</v>
+<v>Ex\exproj\exproj.cydwr\Clocks</v>
+<v>Ex\exproj\exproj.cydwr\Interrupts</v>
+<v>Ex\exproj\exproj.cydwr\System</v>
+<v>Ex\exproj\exproj.cydwr\Directives</v>
+<v>Ex\exproj\exproj.cydwr\Flash Security</v>
+<v>Ex\exproj\Header Files</v>
+<v>Ex\exproj\Header Files\cyapicallbacks.h</v>
+<v>Ex\exproj\Header Files\tm1638.h</v>
+<v>Ex\exproj\Source Files</v>
+<v>Ex\exproj\Source Files\main.c</v>
+<v>Ex\exproj\Source Files\tm1638.c</v>
+<v>Ex\exproj\Generated_Source</v>
+<v>Ex\exproj\Generated_Source\PSoC4</v>
+</ExpandedNodeIds>
+<VisibleNodeIds>
+<v>Ex</v>
+<v>Ex\exproj</v>
+<v>Ex\exproj\TopDesign</v>
+<v>Ex\exproj\exproj.cydwr</v>
+<v>Ex\exproj\exproj.cydwr\Pins</v>
+<v>Ex\exproj\exproj.cydwr\Analog</v>
+<v>Ex\exproj\exproj.cydwr\Clocks</v>
+<v>Ex\exproj\exproj.cydwr\Interrupts</v>
+<v>Ex\exproj\exproj.cydwr\System</v>
+<v>Ex\exproj\exproj.cydwr\Directives</v>
+<v>Ex\exproj\exproj.cydwr\Flash Security</v>
+<v>Ex\exproj\Header Files</v>
+<v>Ex\exproj\Header Files\cyapicallbacks.h</v>
+<v>Ex\exproj\Header Files\tm1638.h</v>
+<v>Ex\exproj\Source Files</v>
+<v>Ex\exproj\Source Files\main.c</v>
+<v>Ex\exproj\Source Files\tm1638.c</v>
+<v>Ex\exproj\Generated_Source</v>
+<v>Ex\exproj\Generated_Source\PSoC4</v>
+<v>Ex\exproj\Generated_Source\PSoC4\Clock_Timer</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cy_boot</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cy_lfclk</v>
+<v>Ex\exproj\Generated_Source\PSoC4\Em_EEPROM_Dynamic</v>
+<v>Ex\exproj\Generated_Source\PSoC4\isr_Timer</v>
+<v>Ex\exproj\Generated_Source\PSoC4\Pin_CLK</v>
+<v>Ex\exproj\Generated_Source\PSoC4\Pin_DIO</v>
+<v>Ex\exproj\Generated_Source\PSoC4\Pin_LED</v>
+<v>Ex\exproj\Generated_Source\PSoC4\Pin_STB</v>
+<v>Ex\exproj\Generated_Source\PSoC4\Timer</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cycodeshareexport.ld</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cycodeshareimport.ld</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cycodeshareimport.scat</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cydevice_trm.h</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cydevicegnu_trm.inc</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cydeviceiar_trm.inc</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cydevicerv_trm.inc</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cydisabledsheets.h</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cyfitter.h</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cyfitter_cfg.c</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cyfitter_cfg.h</v>
+<v>Ex\exproj\Generated_Source\PSoC4\cyfittergnu.inc</v>
+</VisibleNodeIds>
+</CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237>
+<CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237 type_name="CyDesigner.Common.Base.Controls.CyTreeViewState" version="1" SelectedNodeId="">
+<ExpandedNodeIds>
+<v>Ex</v>
+<v>Ex\exproj</v>
+<v>Ex\exproj\TopDesign</v>
+<v>Ex\exproj\TopDesign\TopDesign.cysch</v>
+</ExpandedNodeIds>
+<VisibleNodeIds>
+<v>Ex</v>
+<v>Ex\exproj</v>
+<v>Ex\exproj\TopDesign</v>
+<v>Ex\exproj\TopDesign\TopDesign.cysch</v>
+</VisibleNodeIds>
+</CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237>
+<CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237 type_name="CyDesigner.Common.Base.Controls.CyTreeViewState" version="1" SelectedNodeId="">
+<ExpandedNodeIds>
+<v>Ex</v>
+<v>Ex\exproj</v>
+<v>Ex\exproj\CortexM0p</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Clock_Timer.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Cm0plusStart.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cy_em_eeprom.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\CyBootAsmGnu.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cyfitter_cfg.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\CyFlash.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\CyLFClk.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\CyLib.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cymetadata.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cyPm.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cyutils.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\isr_Timer.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\main.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_CLK.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_CLK_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_DIO.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_DIO_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_LED.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_LED_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_STB.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_STB_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Timer.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Timer_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\tm1638.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\exproj.elf</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\exproj.hex</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\exproj.map</v>
+<v>Ex\exproj\exproj.gpdsc</v>
+<v>Ex\exproj\exproj.rpt</v>
+<v>Ex\exproj\exproj_timing.html</v>
+</ExpandedNodeIds>
+<VisibleNodeIds>
+<v>Ex</v>
+<v>Ex\exproj</v>
+<v>Ex\exproj\CortexM0p</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Clock_Timer.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Cm0plusStart.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cy_em_eeprom.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\CyBootAsmGnu.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cyfitter_cfg.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\CyFlash.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\CyLFClk.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\CyLib.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cymetadata.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cyPm.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\cyutils.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\isr_Timer.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\main.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_CLK.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_CLK_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_DIO.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_DIO_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_LED.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_LED_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_STB.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Pin_STB_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Timer.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\Timer_PM.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\Listing Files\tm1638.lst</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\exproj.elf</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\exproj.hex</v>
+<v>Ex\exproj\CortexM0p\ARM_GCC_541\Debug\exproj.map</v>
+<v>Ex\exproj\exproj.gpdsc</v>
+<v>Ex\exproj\exproj.rpt</v>
+<v>Ex\exproj\exproj_timing.html</v>
+</VisibleNodeIds>
+</CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237>
+</TreeStates>
+<TreeKeysV2>
+<v>Datasheet</v>
+</TreeKeysV2>
+<TreeStatesV2>
+<CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237 type_name="CyDesigner.Common.Base.Controls.CyTreeViewState" version="1" SelectedNodeId="">
+<ExpandedNodeIds>
+<v>Ex</v>
+<v>Ex\exproj</v>
+<v>Ex\exproj\PSoC 4 Architecture TRM</v>
+<v>Ex\exproj\PSoC 4000S Family Datasheet</v>
+<v>Ex\exproj\System Reference Guides</v>
+</ExpandedNodeIds>
+<VisibleNodeIds>
+<v>Ex</v>
+<v>Ex\exproj</v>
+<v>Ex\exproj\PSoC 4 Architecture TRM</v>
+<v>Ex\exproj\PSoC 4000S Family Datasheet</v>
+<v>Ex\exproj\System Reference Guides</v>
+</VisibleNodeIds>
+</CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237>
+</TreeStatesV2>
+</CyGuid_1b906a0f-a7b6-4e4d-a428-82f98b53cb35>
+</dataGuid>
+</userData>
+</CyGuid_fdba8dfd-b15b-4469-9bbb-9e40c3e70997>
+<Unloaded />
+<OpenDocs>
+<name v=".\exproj.cydsn\TopDesign\TopDesign.cysch" />
+<name v=".\exproj.cydsn\exproj.cydwr" />
+<name v=".\exproj.cydsn\tm1638.h" />
+<name v=".\exproj.cydsn\main.c" />
+</OpenDocs>
+<OpenDocsLayout><![CDATA[<?xml version="1.0"?><!--
+
+  Actipro Docking/MDI for WinForms
+  Copyright (c) 2001-2016 Actipro Software LLC.  All rights reserved.
+  http://www.actiprosoftware.com
+
+--><DocumentLayout Version="1.0"><LayoutData><TabbedMdiRootContainer Orientation="Horizontal"><TabbedMdiContainer Size="1107, 446" SelectedTabbedMdiWindow="677aa5f9-6093-41d0-ab8b-241257b7a394"><ToolWindow Key="Start Page:bd4649ab-da6b-4d04-a663-c722b8bf99db:Start Page" Guid="59adb74a-3fa5-4b83-98ff-e91725e4a039" /><DocumentWindow Key="D:\University\Labs\3k1sem\Microprocessors\Ex\exproj.cydsn\TopDesign\TopDesign.cysch" Guid="ae35ace0-981e-484b-bebd-b09b5581099c" /><DocumentWindow Key="D:\University\Labs\3k1sem\Microprocessors\Ex\exproj.cydsn\exproj.cydwr" Guid="d7a817f3-92e0-4398-b669-2b547e4864b1" /><DocumentWindow Key="D:\University\Labs\3k1sem\Microprocessors\Ex\exproj.cydsn\tm1638.h" Guid="677aa5f9-6093-41d0-ab8b-241257b7a394" /><DocumentWindow Key="D:\University\Labs\3k1sem\Microprocessors\Ex\exproj.cydsn\main.c" Guid="ae12c962-dd83-47da-bd9e-3feba6c5e9ae" /></TabbedMdiContainer></TabbedMdiRootContainer><FloatingContainers /></LayoutData></DocumentLayout>]]></OpenDocsLayout>
+<config v="" />
+<AutoUpdate v="true" />
+</CyGuid_843a90a4-0c4b-4e44-991d-05e7fb117a21>
+</CyXmlSerializer>

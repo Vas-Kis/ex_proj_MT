@@ -1,0 +1,12 @@
+# exproj
+# 2026-12-16 09:51:15Z
+
+# IO_2@[IOP=(3)][IoId=(2)] is reserved: SWDDebugEnabled
+dont_use_io iocell 3 2
+# IO_3@[IOP=(3)][IoId=(3)] is reserved: SWDDebugEnabled
+dont_use_io iocell 3 3
+set_location "ClockGenBlock" m0s8clockgenblockcell -1 -1 0
+set_io "Pin_STB(0)" iocell 2 0
+set_io "Pin_CLK(0)" iocell 2 2
+set_io "Pin_DIO(0)" iocell 2 1
+set_io "Pin_LED(0)" iocell 2 5

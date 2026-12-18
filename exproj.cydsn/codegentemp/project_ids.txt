@@ -1,0 +1,6 @@
+D:\Downloads\PSoC\PSoC Creator\4.4\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|725fc745-9afd-4bd6-850d-1ab37313ab43
+C:\Users\User\Documents\PSoC Creator\4.4\Downloads ( 4.4).cylib\Downloads ( 4.4).cyprj|8c6aa7b2-77eb-4d3b-8aaa-3815ab8e22bb
+D:\Downloads\PSoC\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|838316c7-109c-4104-b816-4bb69383dd09
+D:\Downloads\PSoC\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|83be85d9-bf12-4eb1-a734-94372ed271f0
+D:\Downloads\PSoC\PSoC Creator\4.4\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|e93cbdaa-0174-4f2f-a724-542c7b8ef628
+D:\University\Labs\3k1sem\Microprocessors\Ex\exproj.cydsn\exproj.cyprj|f5b768e1-b3a0-42f7-9456-efd852a63cd8

@@ -1,0 +1,14 @@
+--------------- Build Started: 12/16/2026 11:52:22 Project: exproj, Configuration: ARM GCC 5.4-2016-q2-update Debug ---------------
+The code generation step is up to date.
+arm-none-eabi-gcc.exe -mcpu=cortex-m0plus -mthumb -I. -IGenerated_Source\PSoC4 -Wa,-alh=.\CortexM0p\ARM_GCC_541\Debug/tm1638.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og -c tm1638.c -o .\CortexM0p\ARM_GCC_541\Debug\tm1638.o
+arm-none-eabi-ar.exe -rs .\CortexM0p\ARM_GCC_541\Debug\exproj.a .\CortexM0p\ARM_GCC_541\Debug\Pin_STB.o .\CortexM0p\ARM_GCC_541\Debug\Pin_STB_PM.o .\CortexM0p\ARM_GCC_541\Debug\Pin_CLK.o .\CortexM0p\ARM_GCC_541\Debug\Pin_CLK_PM.o .\CortexM0p\ARM_GCC_541\Debug\Pin_DIO.o .\CortexM0p\ARM_GCC_541\Debug\Pin_DIO_PM.o .\CortexM0p\ARM_GCC_541\Debug\Timer.o .\CortexM0p\ARM_GCC_541\Debug\Timer_PM.o .\CortexM0p\ARM_GCC_541\Debug\Clock_Timer.o .\CortexM0p\ARM_GCC_541\Debug\isr_Timer.o .\CortexM0p\ARM_GCC_541\Debug\CyFlash.o .\CortexM0p\ARM_GCC_541\Debug\CyLib.o .\CortexM0p\ARM_GCC_541\Debug\cyPm.o .\CortexM0p\ARM_GCC_541\Debug\cyutils.o .\CortexM0p\ARM_GCC_541\Debug\CyLFClk.o .\CortexM0p\ARM_GCC_541\Debug\cy_em_eeprom.o .\CortexM0p\ARM_GCC_541\Debug\Pin_LED.o .\CortexM0p\ARM_GCC_541\Debug\Pin_LED_PM.o .\CortexM0p\ARM_GCC_541\Debug\CyBootAsmGnu.o
+arm-none-eabi-ar.exe: creating .\CortexM0p\ARM_GCC_541\Debug\exproj.a
+arm-none-eabi-gcc.exe -Wl,--start-group -o D:\University\Labs\3k1sem\Microprocessors\Ex\exproj.cydsn\CortexM0p\ARM_GCC_541\Debug\exproj.elf .\CortexM0p\ARM_GCC_541\Debug\main.o .\CortexM0p\ARM_GCC_541\Debug\tm1638.o .\CortexM0p\ARM_GCC_541\Debug\cyfitter_cfg.o .\CortexM0p\ARM_GCC_541\Debug\cymetadata.o .\CortexM0p\ARM_GCC_541\Debug\Cm0plusStart.o .\CortexM0p\ARM_GCC_541\Debug\exproj.a -mcpu=cortex-m0plus -mthumb -L Generated_Source\PSoC4 -Wl,-Map,.\CortexM0p\ARM_GCC_541\Debug/exproj.map -T Generated_Source\PSoC4\cm0plusgcc.ld -specs=nano.specs -Wl,--gc-sections -g -ffunction-sections -Og -ffat-lto-objects -Wl,--end-group
+cyelftool.exe -C D:\University\Labs\3k1sem\Microprocessors\Ex\exproj.cydsn\CortexM0p\ARM_GCC_541\Debug\exproj.elf --flash_row_size 128 --flash_size 32768 --flash_offset 0x00000000
+No ELF section .cychecksum found, creating one
+Application checksum calculated and stored in ELF section .cychecksum
+Checksum calculated and stored in ELF section .cymeta
+cyelftool.exe -S D:\University\Labs\3k1sem\Microprocessors\Ex\exproj.cydsn\CortexM0p\ARM_GCC_541\Debug\exproj.elf
+Flash used: 3910 of 32768 bytes (11,9%).
+SRAM used: 1512 of 4096 bytes (36,9%). Stack: 1024 bytes. Heap: 128 bytes.
+--------------- Build Succeeded: 12/16/2026 11:52:22 ---------------

@@ -1,0 +1,62 @@
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/CortexM0p/ARM_GCC_541/Debug/tm1638.o : D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Clock_Timer.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/CyFlash.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/CyLFClk.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/CyLib.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_CLK.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_CLK_aliases.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_DIO.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_DIO_aliases.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_LED.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_LED_aliases.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_STB.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_STB_aliases.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Timer.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cmsis_armcc.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cmsis_compiler.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cmsis_gcc.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/core_cm0plus.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/core_cm0plus_psoc4.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cyPm.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cy_em_eeprom.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cydevice_trm.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cydisabledsheets.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cyfitter.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cyfitter_cfg.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cypins.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cytypes.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/isr_Timer.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/project.h D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/tm1638.c D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/tm1638.h 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Clock_Timer.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/CyFlash.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/CyLFClk.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/CyLib.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_CLK.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_CLK_aliases.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_DIO.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_DIO_aliases.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_LED.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_LED_aliases.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_STB.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Pin_STB_aliases.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/Timer.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cmsis_armcc.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cmsis_compiler.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cmsis_gcc.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/core_cm0plus.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/core_cm0plus_psoc4.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cyPm.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cy_em_eeprom.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cydevice_trm.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cydisabledsheets.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cyfitter.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cyfitter_cfg.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cypins.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/cytypes.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/isr_Timer.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/Generated_Source/PSoC4/project.h : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/tm1638.c : 
+
+D:/University/Labs/3k1sem/Microprocessors/Ex/exproj.cydsn/tm1638.h : 
+
